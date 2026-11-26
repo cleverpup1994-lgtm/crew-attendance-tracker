@@ -4,6 +4,16 @@ A simple Flutter app for Android that tracks who's on the job site and for how l
 
 **Try it:** download `crew-attendance.apk` from the [latest release](../../releases/latest) and install it on an Android phone. It works fully offline.
 
+## Screenshots
+
+<p>
+<img src="docs/screenshots/attendance_on_site.png" width="250" alt="On site screen">
+<img src="docs/screenshots/attendance_timesheet.png" width="250" alt="Weekly timesheet with overtime">
+<img src="docs/screenshots/attendance_crew.png" width="250" alt="Crew list with pay rates">
+</p>
+
+Rendered by CI from the real app with a made-up demo crew (`tool/screenshots`).
+
 ## Why I built it
 
 I've worked as a rigger and foreman and kept attendance for big crews by hand. The usual tools are a clipboard, a group text and a spreadsheet at the end of the week. This app puts that whole job in one phone screen a foreman can run with gloves on.
