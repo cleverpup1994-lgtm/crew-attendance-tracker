@@ -27,3 +27,4 @@ windows/
 key.properties
 google-services.json
 .env
+tool/screenshots/out/
