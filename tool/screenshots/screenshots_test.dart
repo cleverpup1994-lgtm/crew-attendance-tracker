@@ -4,7 +4,6 @@ import 'dart:convert';
 
 import 'package:crew_attendance/logic/crew_store.dart';
 import 'package:crew_attendance/main.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'shot_helpers.dart';
